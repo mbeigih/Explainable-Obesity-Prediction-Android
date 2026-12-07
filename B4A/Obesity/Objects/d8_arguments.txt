@@ -1,0 +1,26 @@
+--release
+--output
+D:\Drive E\Concrete\Obesity\B4A\Obesity\Objects
+--lib
+D:\SDK\SDK\platforms\android-29\android.jar
+--min-api
+21
+D:\SDK\SDK\tools\..\extras\b4a_local\unpacked-b4ashared-63885073974000\dex_v1\b4ashared.zip
+d:\sdk\sdk\tools\..\extras\b4a_remote\androidx\multidex\multidex\2.0.1\unpacked-multidex-2.0.1\jars\classes.zip
+D:\SDK\SDK\tools\..\extras\b4a_local\unpacked-core-63885073974000\dex_v1\core.zip
+D:\SDK\SDK\tools\..\extras\b4a_local\unpacked-xui-63885073976000\dex_v1\xui.zip
+D:\SDK\SDK\tools\..\extras\b4a_local\unpacked-json-63885073974000\dex_v1\json.zip
+D:\Drive E\Concrete\Obesity\B4A\Obesity\Objects\dexed\b4a\example\main$1.dex
+D:\Drive E\Concrete\Obesity\B4A\Obesity\Objects\dexed\b4a\example\main$B4AMenuItemsClickListener.dex
+D:\Drive E\Concrete\Obesity\B4A\Obesity\Objects\dexed\b4a\example\main$HandleKeyDelayed.dex
+D:\Drive E\Concrete\Obesity\B4A\Obesity\Objects\dexed\b4a\example\main$ResumeMessage.dex
+D:\Drive E\Concrete\Obesity\B4A\Obesity\Objects\dexed\b4a\example\main$WaitForLayout.dex
+D:\Drive E\Concrete\Obesity\B4A\Obesity\Objects\dexed\b4a\example\main.dex
+D:\Drive E\Concrete\Obesity\B4A\Obesity\Objects\dexed\b4a\example\R$drawable.dex
+D:\Drive E\Concrete\Obesity\B4A\Obesity\Objects\dexed\b4a\example\R$style.dex
+D:\Drive E\Concrete\Obesity\B4A\Obesity\Objects\dexed\b4a\example\R.dex
+D:\Drive E\Concrete\Obesity\B4A\Obesity\Objects\dexed\b4a\example\starter$1.dex
+D:\Drive E\Concrete\Obesity\B4A\Obesity\Objects\dexed\b4a\example\starter$2.dex
+D:\Drive E\Concrete\Obesity\B4A\Obesity\Objects\dexed\b4a\example\starter$starter_BR.dex
+D:\Drive E\Concrete\Obesity\B4A\Obesity\Objects\dexed\b4a\example\starter.dex
+D:\Drive E\Concrete\Obesity\B4A\Obesity\Objects\dexed\b4a\example\designerscripts\LS_layout.dex
